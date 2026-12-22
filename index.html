@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteringsguide – GIK32J (Grupp 15)</title>
+    <meta name="description" content="Responsiv sorteringsguide för hushåll: plast, glas, metall, papper, elektronik och restavfall.">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/app.js" defer></script>
+</head>
+
+<body class="page">
+    <header class="navigation-bar">
+        <div class="navigation-bar__inner">
+            <h1 class="site-title">Sorteringsguide</h1>
+            <nav class="main-nav" aria-label="Kategori meny">
+                <ul class="main-nav__list" id="category-filters">
+                    <li class="main-nav__item">
+                        <button type="button" class="main-nav__link main-nav__link--active" data-category="alla" aria-pressed="true">Alla</button>
+                    </li>
+                    <li class="main-nav__item">
+                        <button type="button" class="main-nav__link" data-category="plast" aria-pressed="false">Plast</button>
+                    </li>
+                    <li class="main-nav__item">
+                        <button type="button" class="main-nav__link" data-category="glas" aria-pressed="false">Glas</button>
+                    </li>
+                    <li class="main-nav__item">
+                        <button type="button" class="main-nav__link" data-category="metall" aria-pressed="false">Metall</button>
+                    </li>
+                    <li class="main-nav__item">
+                        <button type="button" class="main-nav__link" data-category="papper" aria-pressed="false">Papper</button>
+                    </li>
+                    <li class="main-nav__item">
+                        <button type="button" class="main-nav__link" data-category="elektronik" aria-pressed="false">Elektronik</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content-panel">
+        <section class="search-panel" aria-labelledby="search-heading">
+            <h2 id="search-heading" class="search-panel__title">Vad ska slängas?</h2>
+            <form class="search-form" id="search-form" role="search">
+                <label class="search-form__label" for="search-input">Sök föremål eller material</label>
+                <div class="search-form__row">
+                    <input class="search-form__input" id="search-input" name="query" type="search" placeholder="T.ex. mjölkpaket, glödlampa, konservburk...">
+                    <button class="search-form__button" id="search-reset" type="button">Rensa</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="results-panel" aria-live="polite">
+            <div class="results-panel__meta">
+                <h2 class="results-panel__title">Resultat</h2>
+                <p class="results-panel__status" id="status-message" role="status"></p>
+            </div>
+            <div class="results-list" id="results-container"></div>
+        </section>
+    </main>
+
+    <footer class="site-info">
+        <p class="site-info__copyright">&copy; 2026 Grupp 15 – GIK32J Sorteringsguide</p>
+    </footer>
+</body>
+
+</html>
